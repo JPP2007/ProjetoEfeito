@@ -21,11 +21,11 @@ function App() {
 
 
   return (
-    <>
+    <div>
     <Inicio/>
     <Header/>
     <Footer/>
-    </>
+    </div>
   )
 }
 
